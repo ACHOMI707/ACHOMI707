@@ -20,11 +20,20 @@
   <a href="https://www.tiktok.com/@achomi.al_anbari">
     <img src="https://img.shields.io/badge/TikTok-@achomi.al__anbari-010101?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok @achomi.al_anbari" />
   </a>
-  <a href="https://github.com/achomi7o7noreply-psplay/PS5-KBM-Bridge/releases/latest">
-    <img src="https://img.shields.io/github/v/release/achomi7o7noreply-psplay/PS5-KBM-Bridge?style=flat-square&label=PS5%20KBM%20Bridge&color=0070D1" alt="PS5 KBM Bridge Latest Release" />
+</p>
+
+<p>
+  <a href="https://github.com/ACHOMI707/PS5-KBM-Bridge/releases/latest">
+    <img src="https://img.shields.io/github/v/release/ACHOMI707/PS5-KBM-Bridge?style=flat-square&label=PS5%20KBM%20Bridge&color=0070D1" alt="PS5 KBM Bridge Latest Release" />
   </a>
-  <a href="https://github.com/achomi7o7noreply-psplay/PS5-KBM-Bridge/releases">
-    <img src="https://img.shields.io/github/downloads/achomi7o7noreply-psplay/PS5-KBM-Bridge/total?style=flat-square&label=Total%20Downloads&color=16A34A" alt="PS5 KBM Bridge Total Downloads" />
+  <a href="https://github.com/ACHOMI707/PS5-KBM-Bridge/releases">
+    <img src="https://img.shields.io/github/downloads/ACHOMI707/PS5-KBM-Bridge/total?style=flat-square&label=PS5%20KBM%20Downloads&color=16A34A" alt="PS5 KBM Bridge Total Downloads" />
+  </a>
+  <a href="https://github.com/ACHOMI707/DesktopHub/releases/latest">
+    <img src="https://img.shields.io/github/v/release/ACHOMI707/DesktopHub?style=flat-square&label=DesktopHub&color=6366F1" alt="DesktopHub Latest Release" />
+  </a>
+  <a href="https://github.com/ACHOMI707/DesktopHub/releases">
+    <img src="https://img.shields.io/github/downloads/ACHOMI707/DesktopHub/total?style=flat-square&label=DesktopHub%20Downloads&color=16A34A" alt="DesktopHub Total Downloads" />
   </a>
 </p>
 
@@ -52,13 +61,13 @@ Indie Tool Maker & Vibe Coder (AI-Assisted) building free, lightweight, privacy-
 
 | App / Tool | Platforms | Overview | Download / Status |
 | :--- | :--- | :--- | :--- |
-| **[PS5 KBM Bridge](https://github.com/achomi7o7noreply-psplay/PS5-KBM-Bridge)** | Windows 10/11, Linux Mint | Play PS5 & PS4 with Keyboard & Mouse on Windows & Linux Mint (Universal GPU Engine, Live Mouse DPI/Sensitivity, 10 UI Languages, In-App Auto-Updater). | [![Latest Version](https://img.shields.io/github/v/release/achomi7o7noreply-psplay/PS5-KBM-Bridge?style=flat-square&label=Version&color=0070D1)](https://github.com/achomi7o7noreply-psplay/PS5-KBM-Bridge/releases/latest)<br />[Latest Release](https://github.com/achomi7o7noreply-psplay/PS5-KBM-Bridge/releases/latest) |
-| **DesktopHub** *(Coming Soon)* | Windows, Linux | Lightweight PlayStation-style Desktop Shell & Launcher with Zero-GPU mode for low-end PCs. | ![Coming Soon](https://img.shields.io/badge/Status-Coming%20Soon-475569?style=flat-square) |
+| **[PS5 KBM Bridge](https://github.com/ACHOMI707/PS5-KBM-Bridge)** | Windows 10/11, Linux Mint | Play PS5 & PS4 with Keyboard & Mouse on Windows & Linux Mint (Universal GPU Engine, Live Mouse DPI/Sensitivity, 10 UI Languages, In-App Auto-Updater). | [![PS5 KBM Bridge Release](https://img.shields.io/github/v/release/ACHOMI707/PS5-KBM-Bridge?style=flat-square&label=Version&color=0070D1)](https://github.com/ACHOMI707/PS5-KBM-Bridge/releases/latest)<br />[![PS5 KBM Bridge Downloads](https://img.shields.io/github/downloads/ACHOMI707/PS5-KBM-Bridge/total?style=flat-square&label=Downloads&color=16A34A)](https://github.com/ACHOMI707/PS5-KBM-Bridge/releases)<br />[Latest Release](https://github.com/ACHOMI707/PS5-KBM-Bridge/releases/latest) |
+| **[DesktopHub](https://github.com/ACHOMI707/DesktopHub)** | Windows 10/11, Linux | Ultra-Lightweight, Zero-Idle-GPU Console-Style Desktop Hub & Shell Experience for Windows & Linux (PS5-Style Hub, Smart Auto-Categorization, 10 Languages incl. Arabic RTL, Full Shell Mode & Watchdog). | [![DesktopHub Release](https://img.shields.io/github/v/release/ACHOMI707/DesktopHub?style=flat-square&label=Version&color=6366F1)](https://github.com/ACHOMI707/DesktopHub/releases/latest)<br />[![DesktopHub Downloads](https://img.shields.io/github/downloads/ACHOMI707/DesktopHub/total?style=flat-square&label=Downloads&color=16A34A)](https://github.com/ACHOMI707/DesktopHub/releases)<br />[Latest Release](https://github.com/ACHOMI707/DesktopHub/releases/latest) |
 
 <div dir="rtl" align="right">
 
-- **PS5 KBM Bridge:** تشغيل ألعاب PS5 و PS4 باستخدام لوحة المفاتيح والفأرة على Windows و Linux Mint (محرك رسومي شامل Universal GPU Engine، تحكم فوري في حساسية الفأرة و DPI، دعم 10 لغات للواجهة، ومحدّث تلقائي داخل التطبيق) — [تحميل أحدث إصدار](https://github.com/achomi7o7noreply-psplay/PS5-KBM-Bridge/releases/latest).
-- **DesktopHub *(قريباً)*:** واجهة ومُشغّل سطح مكتب خفيف بتصميم مستوحى من PlayStation مع وضع Zero-GPU للأجهزة الضعيفة.
+- **PS5 KBM Bridge:** تشغيل ألعاب PS5 و PS4 باستخدام لوحة المفاتيح والفأرة على Windows و Linux Mint (محرك رسومي شامل Universal GPU Engine، تحكم فوري في حساسية الفأرة و DPI، دعم 10 لغات للواجهة، ومحدّث تلقائي داخل التطبيق) — [تحميل أحدث إصدار](https://github.com/ACHOMI707/PS5-KBM-Bridge/releases/latest).
+- **DesktopHub:** واجهة ومُشغّل سطح مكتب خفيف للغاية بوضع Zero-Idle-GPU بتصميم مستوحى من أجهزة الألعاب لنظامي Windows و Linux (تصنيف تلقائي ذكي للتطبيقات والألعاب، دعم 10 لغات بينها العربية RTL، وضع Shell كامل آمن مع Watchdog ومثبت وإزالة نظيفة) — [تحميل أحدث إصدار](https://github.com/ACHOMI707/DesktopHub/releases/latest).
 
 </div>
 
