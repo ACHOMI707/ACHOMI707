@@ -41,6 +41,12 @@
   <a href="https://github.com/ACHOMI707/SoundPilot/releases">
     <img src="https://img.shields.io/github/downloads/ACHOMI707/SoundPilot/total?style=flat-square&label=SoundPilot%20Downloads&color=16A34A" alt="SoundPilot Total Downloads" />
   </a>
+  <a href="https://github.com/ACHOMI707/FreezeBoost/releases/latest">
+    <img src="https://img.shields.io/github/v/release/ACHOMI707/FreezeBoost?style=flat-square&label=FreezeBoost&color=0891B2" alt="FreezeBoost Latest Release" />
+  </a>
+  <a href="https://github.com/ACHOMI707/FreezeBoost/releases">
+    <img src="https://img.shields.io/github/downloads/ACHOMI707/FreezeBoost/total?style=flat-square&label=FreezeBoost%20Downloads&color=16A34A" alt="FreezeBoost Total Downloads" />
+  </a>
 </p>
 
 </div>
@@ -70,12 +76,14 @@ Indie Tool Maker & Vibe Coder (AI-Assisted) building free, lightweight, privacy-
 | **[PS5 KBM Bridge](https://github.com/ACHOMI707/PS5-KBM-Bridge)** | Windows 10/11, Linux Mint | Play PS5 & PS4 with Keyboard & Mouse on Windows & Linux Mint (Universal GPU Engine, Live Mouse DPI/Sensitivity, 10 UI Languages, In-App Auto-Updater). | [![PS5 KBM Bridge Release](https://img.shields.io/github/v/release/ACHOMI707/PS5-KBM-Bridge?style=flat-square&label=Version&color=0070D1)](https://github.com/ACHOMI707/PS5-KBM-Bridge/releases/latest)<br />[![PS5 KBM Bridge Downloads](https://img.shields.io/github/downloads/ACHOMI707/PS5-KBM-Bridge/total?style=flat-square&label=Downloads&color=16A34A)](https://github.com/ACHOMI707/PS5-KBM-Bridge/releases)<br />[Latest Release](https://github.com/ACHOMI707/PS5-KBM-Bridge/releases/latest) |
 | **[DesktopHub](https://github.com/ACHOMI707/DesktopHub)** | Windows 10/11, Linux | Ultra-Lightweight, Zero-Idle-GPU Console-Style Desktop Hub & Shell Experience for Windows & Linux (PS5-Style Hub, Smart Auto-Categorization, 10 Languages incl. Arabic RTL, Full Shell Mode & Watchdog). | [![DesktopHub Release](https://img.shields.io/github/v/release/ACHOMI707/DesktopHub?style=flat-square&label=Version&color=6366F1)](https://github.com/ACHOMI707/DesktopHub/releases/latest)<br />[![DesktopHub Downloads](https://img.shields.io/github/downloads/ACHOMI707/DesktopHub/total?style=flat-square&label=Downloads&color=16A34A)](https://github.com/ACHOMI707/DesktopHub/releases)<br />[Latest Release](https://github.com/ACHOMI707/DesktopHub/releases/latest) |
 | **[SoundPilot](https://github.com/ACHOMI707/SoundPilot)** | Windows 10/11 | Smart Per-App Audio Director for Windows (Voice Priority Auto-Ducking, Night Mode Loudness Limiter, 1-3 Key Custom Global Hotkeys, 10 UI Languages, Zero-GPU Tray Mode & In-App Auto-Updater). | [![SoundPilot Release](https://img.shields.io/github/v/release/ACHOMI707/SoundPilot?style=flat-square&label=Version&color=0284C7)](https://github.com/ACHOMI707/SoundPilot/releases/latest)<br />[![SoundPilot Downloads](https://img.shields.io/github/downloads/ACHOMI707/SoundPilot/total?style=flat-square&label=Downloads&color=16A34A)](https://github.com/ACHOMI707/SoundPilot/releases)<br />[Latest Release](https://github.com/ACHOMI707/SoundPilot/releases/latest) |
+| **[FreezeBoost](https://github.com/ACHOMI707/FreezeBoost)** | Windows 10/11 | True Process Freezer & Instant RAM/Cache Booster for Windows (Smart Skip Playing Audio & Busy/AI App Guards, Auto-Boost Trigger Rules, 1-3 Key Custom Hotkeys, 10 UI Languages, Zero-GPU Tray Mode & In-App Auto-Updater). | [![FreezeBoost Release](https://img.shields.io/github/v/release/ACHOMI707/FreezeBoost?style=flat-square&label=Version&color=0891B2)](https://github.com/ACHOMI707/FreezeBoost/releases/latest)<br />[![FreezeBoost Downloads](https://img.shields.io/github/downloads/ACHOMI707/FreezeBoost/total?style=flat-square&label=Downloads&color=16A34A)](https://github.com/ACHOMI707/FreezeBoost/releases)<br />[Latest Release](https://github.com/ACHOMI707/FreezeBoost/releases/latest) |
 
 <div dir="rtl" align="right">
 
 - **PS5 KBM Bridge:** تشغيل ألعاب PS5 و PS4 باستخدام لوحة المفاتيح والفأرة على Windows و Linux Mint (محرك رسومي شامل Universal GPU Engine، تحكم فوري في حساسية الفأرة و DPI، دعم 10 لغات للواجهة، ومحدّث تلقائي داخل التطبيق) — [تحميل أحدث إصدار](https://github.com/ACHOMI707/PS5-KBM-Bridge/releases/latest).
 - **DesktopHub:** واجهة ومُشغّل سطح مكتب خفيف للغاية بوضع Zero-Idle-GPU بتصميم مستوحى من أجهزة الألعاب لنظامي Windows و Linux (تصنيف تلقائي ذكي للتطبيقات والألعاب، دعم 10 لغات بينها العربية RTL، وضع Shell كامل آمن مع Watchdog ومثبت وإزالة نظيفة) — [تحميل أحدث إصدار](https://github.com/ACHOMI707/DesktopHub/releases/latest).
 - **SoundPilot:** مدير صوت ذكي لكل تطبيق على Windows 10/11 (خفض تلقائي لصوت الخلفية عند أولوية الصوت Voice Priority Auto-Ducking، محدد صوت الوضع الليلي Night Mode، اختصارات عامة مخصصة من 1 إلى 3 مفاتيح، دعم 10 لغات، وضع Zero-GPU في شريط المهام ومحدّث تلقائي) — [تحميل أحدث إصدار](https://github.com/ACHOMI707/SoundPilot/releases/latest).
+- **FreezeBoost:** مُجمّد عمليات حقيقي ومُسرّع فوري للرام والكاش على Windows 10/11 (حراس التخطي الذكي للصوت النشط والتطبيقات المشغولة وتطبيقات الذكاء الاصطناعي، قواعد التسريع التلقائي Auto-Boost، اختصارات عامة مخصصة من 1 إلى 3 مفاتيح، دعم 10 لغات، وضع Zero-GPU في شريط المهام ومحدّث تلقائي) — [تحميل أحدث إصدار](https://github.com/ACHOMI707/FreezeBoost/releases/latest).
 
 </div>
 
@@ -85,12 +93,10 @@ Indie Tool Maker & Vibe Coder (AI-Assisted) building free, lightweight, privacy-
 
 | Upcoming Tool | Target Platform | Planned Overview | Status |
 | :--- | :--- | :--- | :--- |
-| **FreezeBoost** *(True Process Freezer)* | Windows 10/11 | Pause heavy background apps (browsers, launchers, Discord) with 1 click to reclaim RAM & CPU while gaming or editing without closing a single tab, then resume instantly. | ![Coming Soon](https://img.shields.io/badge/Status-Coming%20Soon-D97706?style=flat-square) |
 | **CleanGuard** *(Community Anti-Toxicity Bot)* | Discord / Voice & Chat | Smart multi-language moderation bot for Discord & voice/chat communities (Arabic dialects + global languages) detecting text and voice profanity with an automated escalating timeout ladder (`Warning -> 1h -> 12h -> 7d`) and full owner override control. | ![Coming Soon](https://img.shields.io/badge/Status-Coming%20Soon-D97706?style=flat-square) |
 
 <div dir="rtl" align="right">
 
-- **FreezeBoost (قريباً — مُجمّد العمليات الحقيقي):** إيقاف مؤقت للتطبيقات الثقيلة في الخلفية (المتصفحات، مشغّلات الألعاب، Discord) بنقرة واحدة لتحرير الذاكرة والمعالج أثناء اللعب أو المونتاج دون إغلاق أي تبويب، ثم استئنافها فوراً.
 - **CleanGuard (قريباً — بوت حماية المجتمعات من الألفاظ المسيئة):** بوت إشراف ذكي متعدد اللغات لمجتمعات Discord والدردشة الصوتية والنصية (اللهجات العربية واللغات العالمية) يكتشف الإساءة النصية والصوتية مع سُلّم عقوبات تصاعدي تلقائي (`Warning -> 1h -> 12h -> 7d`) وتحكم كامل لمالك الخادم.
 
 </div>
